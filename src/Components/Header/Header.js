@@ -48,8 +48,10 @@ function Header() {
         }}>Logout</span>}
         <div className="sellMenu">
           <SellButton></SellButton>
-          <div className="sellMenuContent">
-            <SellButtonPlus></SellButtonPlus>
+          <div className="sellMenuContent"onClick={()=>{
+              history.push('/create')
+            }}>
+            <SellButtonPlus ></SellButtonPlus>
             <span>SELL</span>
           </div>
         </div>
